@@ -1,0 +1,241 @@
+Condition,P,Repeat,Version,N,Classical,Polynomial
+Same digit,5,0,Original,784,0.0,0.0
+Same digit,5,0,Background removed,242,1.0,1.0
+Same digit,5,1,Original,784,0.0,0.0
+Same digit,5,1,Background removed,202,0.6,1.0
+Same digit,5,2,Original,784,0.0,0.0
+Same digit,5,2,Background removed,215,1.0,1.0
+Same digit,5,3,Original,784,0.0,0.0
+Same digit,5,3,Background removed,241,0.9333333333333333,1.0
+Same digit,5,4,Original,784,0.0,0.0
+Same digit,5,4,Background removed,181,0.7333333333333333,1.0
+Same digit,5,5,Original,784,0.0,0.0
+Same digit,5,5,Background removed,222,0.8,1.0
+Same digit,5,6,Original,784,0.0,0.0
+Same digit,5,6,Background removed,222,1.0,1.0
+Same digit,5,7,Original,784,0.0,0.0
+Same digit,5,7,Background removed,253,0.4,1.0
+Same digit,5,8,Original,784,0.0,0.0
+Same digit,5,8,Background removed,249,1.0,1.0
+Same digit,5,9,Original,784,0.0,0.0
+Same digit,5,9,Background removed,157,1.0,1.0
+Same digit,10,0,Original,784,0.0,0.0
+Same digit,10,0,Background removed,238,0.1,0.8
+Same digit,10,1,Original,784,0.0,0.0
+Same digit,10,1,Background removed,227,0.0,1.0
+Same digit,10,2,Original,784,0.0,0.0
+Same digit,10,2,Background removed,277,0.0,1.0
+Same digit,10,3,Original,784,0.0,0.0
+Same digit,10,3,Background removed,262,0.0,1.0
+Same digit,10,4,Original,784,0.0,0.0
+Same digit,10,4,Background removed,253,0.0,1.0
+Same digit,10,5,Original,784,0.0,0.0
+Same digit,10,5,Background removed,254,0.0,1.0
+Same digit,10,6,Original,784,0.0,0.0
+Same digit,10,6,Background removed,262,0.0,1.0
+Same digit,10,7,Original,784,0.0,0.0
+Same digit,10,7,Background removed,256,0.1,1.0
+Same digit,10,8,Original,784,0.0,0.0
+Same digit,10,8,Background removed,257,0.1,0.9666666666666667
+Same digit,10,9,Original,784,0.0,0.0
+Same digit,10,9,Background removed,252,0.1,1.0
+Same digit,20,0,Original,784,0.0,0.0
+Same digit,20,0,Background removed,296,0.0,0.18333333333333332
+Same digit,20,1,Original,784,0.0,0.0
+Same digit,20,1,Background removed,282,0.0,0.16666666666666666
+Same digit,20,2,Original,784,0.0,0.0
+Same digit,20,2,Background removed,292,0.0,0.15
+Same digit,20,3,Original,784,0.0,0.0
+Same digit,20,3,Background removed,318,0.0,0.21666666666666667
+Same digit,20,4,Original,784,0.0,0.0
+Same digit,20,4,Background removed,338,0.0,0.23333333333333334
+Same digit,20,5,Original,784,0.0,0.0
+Same digit,20,5,Background removed,321,0.0,0.1
+Same digit,20,6,Original,784,0.0,0.0
+Same digit,20,6,Background removed,307,0.0,0.16666666666666666
+Same digit,20,7,Original,784,0.0,0.0
+Same digit,20,7,Background removed,330,0.0,0.18333333333333332
+Same digit,20,8,Original,784,0.0,0.0
+Same digit,20,8,Background removed,290,0.0,0.25
+Same digit,20,9,Original,784,0.0,0.0
+Same digit,20,9,Background removed,331,0.0,0.25
+Same digit,40,0,Original,784,0.0,0.0
+Same digit,40,0,Background removed,384,0.0,0.0
+Same digit,40,1,Original,784,0.0,0.0
+Same digit,40,1,Background removed,331,0.0,0.025
+Same digit,40,2,Original,784,0.0,0.0
+Same digit,40,2,Background removed,356,0.0,0.041666666666666664
+Same digit,40,3,Original,784,0.0,0.0
+Same digit,40,3,Background removed,381,0.0,0.041666666666666664
+Same digit,40,4,Original,784,0.0,0.0
+Same digit,40,4,Background removed,363,0.0,0.058333333333333334
+Same digit,40,5,Original,784,0.0,0.0
+Same digit,40,5,Background removed,344,0.0,0.025
+Same digit,40,6,Original,784,0.0,0.0
+Same digit,40,6,Background removed,360,0.0,0.016666666666666666
+Same digit,40,7,Original,784,0.0,0.0
+Same digit,40,7,Background removed,323,0.0,0.0
+Same digit,40,8,Original,784,0.0,0.0
+Same digit,40,8,Background removed,354,0.0,0.025
+Same digit,40,9,Original,784,0.0,0.0
+Same digit,40,9,Background removed,349,0.0,0.0
+Same digit,80,0,Original,784,0.0,0.0
+Same digit,80,0,Background removed,392,0.0,0.0
+Same digit,80,1,Original,784,0.0,0.0
+Same digit,80,1,Background removed,368,0.0,0.0
+Same digit,80,2,Original,784,0.0,0.0
+Same digit,80,2,Background removed,400,0.0,0.0
+Same digit,80,3,Original,784,0.0,0.0
+Same digit,80,3,Background removed,395,0.0,0.0
+Same digit,80,4,Original,784,0.0,0.0
+Same digit,80,4,Background removed,412,0.0,0.0
+Same digit,80,5,Original,784,0.0,0.0
+Same digit,80,5,Background removed,411,0.0,0.0
+Same digit,80,6,Original,784,0.0,0.0
+Same digit,80,6,Background removed,389,0.0,0.0
+Same digit,80,7,Original,784,0.0,0.0
+Same digit,80,7,Background removed,363,0.0,0.0
+Same digit,80,8,Original,784,0.0,0.0
+Same digit,80,8,Background removed,378,0.0,0.0
+Same digit,80,9,Original,784,0.0,0.0
+Same digit,80,9,Background removed,399,0.0,0.0
+Same digit,160,0,Original,784,0.0,0.0
+Same digit,160,0,Background removed,420,0.0,0.0
+Same digit,160,1,Original,784,0.0,0.0
+Same digit,160,1,Background removed,426,0.0,0.0
+Same digit,160,2,Original,784,0.0,0.0
+Same digit,160,2,Background removed,421,0.0,0.0
+Same digit,160,3,Original,784,0.0,0.0
+Same digit,160,3,Background removed,432,0.0,0.0
+Same digit,160,4,Original,784,0.0,0.0
+Same digit,160,4,Background removed,436,0.0,0.0
+Same digit,160,5,Original,784,0.0,0.0
+Same digit,160,5,Background removed,402,0.0,0.0
+Same digit,160,6,Original,784,0.0,0.0
+Same digit,160,6,Background removed,398,0.0,0.0
+Same digit,160,7,Original,784,0.0,0.0
+Same digit,160,7,Background removed,428,0.0,0.0
+Same digit,160,8,Original,784,0.0,0.0
+Same digit,160,8,Background removed,417,0.0,0.0
+Same digit,160,9,Original,784,0.0,0.0
+Same digit,160,9,Background removed,429,0.0,0.0
+Mixed digit,5,0,Original,784,0.0,0.0
+Mixed digit,5,0,Background removed,270,1.0,1.0
+Mixed digit,5,1,Original,784,0.0,0.2
+Mixed digit,5,1,Background removed,311,1.0,1.0
+Mixed digit,5,2,Original,784,0.0,0.0
+Mixed digit,5,2,Background removed,269,1.0,1.0
+Mixed digit,5,3,Original,784,0.0,0.9333333333333333
+Mixed digit,5,3,Background removed,341,1.0,1.0
+Mixed digit,5,4,Original,784,0.0,0.0
+Mixed digit,5,4,Background removed,255,1.0,1.0
+Mixed digit,5,5,Original,784,0.0,0.2
+Mixed digit,5,5,Background removed,298,1.0,1.0
+Mixed digit,5,6,Original,784,0.0,0.0
+Mixed digit,5,6,Background removed,245,1.0,1.0
+Mixed digit,5,7,Original,784,0.0,0.2
+Mixed digit,5,7,Background removed,282,1.0,1.0
+Mixed digit,5,8,Original,784,0.0,0.13333333333333333
+Mixed digit,5,8,Background removed,293,1.0,1.0
+Mixed digit,5,9,Original,784,0.0,0.0
+Mixed digit,5,9,Background removed,285,1.0,1.0
+Mixed digit,10,0,Original,784,0.0,0.0
+Mixed digit,10,0,Background removed,337,0.0,1.0
+Mixed digit,10,1,Original,784,0.0,0.0
+Mixed digit,10,1,Background removed,338,0.1,1.0
+Mixed digit,10,2,Original,784,0.0,0.0
+Mixed digit,10,2,Background removed,348,0.1,1.0
+Mixed digit,10,3,Original,784,0.0,0.0
+Mixed digit,10,3,Background removed,359,0.06666666666666667,1.0
+Mixed digit,10,4,Original,784,0.0,0.0
+Mixed digit,10,4,Background removed,351,0.1,1.0
+Mixed digit,10,5,Original,784,0.0,0.0
+Mixed digit,10,5,Background removed,379,0.2,1.0
+Mixed digit,10,6,Original,784,0.0,0.0
+Mixed digit,10,6,Background removed,341,0.0,1.0
+Mixed digit,10,7,Original,784,0.0,0.0
+Mixed digit,10,7,Background removed,377,0.0,1.0
+Mixed digit,10,8,Original,784,0.0,0.0
+Mixed digit,10,8,Background removed,360,0.1,1.0
+Mixed digit,10,9,Original,784,0.0,0.0
+Mixed digit,10,9,Background removed,321,0.16666666666666666,1.0
+Mixed digit,20,0,Original,784,0.0,0.0
+Mixed digit,20,0,Background removed,412,0.0,0.5666666666666667
+Mixed digit,20,1,Original,784,0.0,0.0
+Mixed digit,20,1,Background removed,395,0.0,0.43333333333333335
+Mixed digit,20,2,Original,784,0.0,0.0
+Mixed digit,20,2,Background removed,382,0.0,0.8
+Mixed digit,20,3,Original,784,0.0,0.0
+Mixed digit,20,3,Background removed,408,0.0,0.5
+Mixed digit,20,4,Original,784,0.0,0.0
+Mixed digit,20,4,Background removed,425,0.0,0.45
+Mixed digit,20,5,Original,784,0.0,0.0
+Mixed digit,20,5,Background removed,411,0.0,0.55
+Mixed digit,20,6,Original,784,0.0,0.0
+Mixed digit,20,6,Background removed,376,0.0,0.6
+Mixed digit,20,7,Original,784,0.0,0.0
+Mixed digit,20,7,Background removed,381,0.0,0.55
+Mixed digit,20,8,Original,784,0.0,0.0
+Mixed digit,20,8,Background removed,375,0.0,0.5166666666666667
+Mixed digit,20,9,Original,784,0.0,0.0
+Mixed digit,20,9,Background removed,374,0.0,0.48333333333333334
+Mixed digit,40,0,Original,784,0.0,0.0
+Mixed digit,40,0,Background removed,423,0.0,0.15
+Mixed digit,40,1,Original,784,0.0,0.0
+Mixed digit,40,1,Background removed,428,0.0,0.10833333333333334
+Mixed digit,40,2,Original,784,0.0,0.0
+Mixed digit,40,2,Background removed,411,0.0,0.15833333333333333
+Mixed digit,40,3,Original,784,0.0,0.0
+Mixed digit,40,3,Background removed,435,0.0,0.125
+Mixed digit,40,4,Original,784,0.0,0.0
+Mixed digit,40,4,Background removed,423,0.0,0.05
+Mixed digit,40,5,Original,784,0.0,0.0
+Mixed digit,40,5,Background removed,425,0.0,0.125
+Mixed digit,40,6,Original,784,0.0,0.0
+Mixed digit,40,6,Background removed,439,0.0,0.1
+Mixed digit,40,7,Original,784,0.0,0.0
+Mixed digit,40,7,Background removed,405,0.0,0.14166666666666666
+Mixed digit,40,8,Original,784,0.0,0.0
+Mixed digit,40,8,Background removed,432,0.0,0.11666666666666667
+Mixed digit,40,9,Original,784,0.0,0.0
+Mixed digit,40,9,Background removed,440,0.0,0.13333333333333333
+Mixed digit,80,0,Original,784,0.0,0.0
+Mixed digit,80,0,Background removed,481,0.0,0.0
+Mixed digit,80,1,Original,784,0.0,0.0
+Mixed digit,80,1,Background removed,465,0.0,0.0
+Mixed digit,80,2,Original,784,0.0,0.0
+Mixed digit,80,2,Background removed,466,0.0,0.0
+Mixed digit,80,3,Original,784,0.0,0.0
+Mixed digit,80,3,Background removed,460,0.0,0.0125
+Mixed digit,80,4,Original,784,0.0,0.0
+Mixed digit,80,4,Background removed,498,0.0,0.0
+Mixed digit,80,5,Original,784,0.0,0.0
+Mixed digit,80,5,Background removed,458,0.0,0.0
+Mixed digit,80,6,Original,784,0.0,0.0
+Mixed digit,80,6,Background removed,474,0.0,0.0
+Mixed digit,80,7,Original,784,0.0,0.0
+Mixed digit,80,7,Background removed,466,0.0,0.0
+Mixed digit,80,8,Original,784,0.0,0.0
+Mixed digit,80,8,Background removed,455,0.0,0.0
+Mixed digit,80,9,Original,784,0.0,0.0
+Mixed digit,80,9,Background removed,480,0.0,0.0125
+Mixed digit,160,0,Original,784,0.0,0.0
+Mixed digit,160,0,Background removed,507,0.0,0.0
+Mixed digit,160,1,Original,784,0.0,0.0
+Mixed digit,160,1,Background removed,500,0.0,0.0
+Mixed digit,160,2,Original,784,0.0,0.0
+Mixed digit,160,2,Background removed,498,0.0,0.0
+Mixed digit,160,3,Original,784,0.0,0.0
+Mixed digit,160,3,Background removed,506,0.0,0.0
+Mixed digit,160,4,Original,784,0.0,0.0
+Mixed digit,160,4,Background removed,488,0.0,0.0
+Mixed digit,160,5,Original,784,0.0,0.0
+Mixed digit,160,5,Background removed,499,0.0,0.0
+Mixed digit,160,6,Original,784,0.0,0.0
+Mixed digit,160,6,Background removed,488,0.0,0.0
+Mixed digit,160,7,Original,784,0.0,0.0
+Mixed digit,160,7,Background removed,497,0.0,0.0
+Mixed digit,160,8,Original,784,0.0,0.0
+Mixed digit,160,8,Background removed,516,0.0,0.0
+Mixed digit,160,9,Original,784,0.0,0.0
+Mixed digit,160,9,Background removed,505,0.0,0.0

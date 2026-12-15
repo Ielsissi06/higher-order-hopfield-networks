@@ -1,0 +1,181 @@
+Condition,P,Repeat,N,Classical,Polynomial
+Random,5,0,784,1.0,1.0
+Random,5,1,784,1.0,1.0
+Random,5,2,784,1.0,1.0
+Random,5,3,784,1.0,1.0
+Random,5,4,784,1.0,1.0
+Random,5,5,784,1.0,1.0
+Random,5,6,784,1.0,1.0
+Random,5,7,784,1.0,1.0
+Random,5,8,784,1.0,1.0
+Random,5,9,784,1.0,1.0
+Random,10,0,784,1.0,1.0
+Random,10,1,784,1.0,1.0
+Random,10,2,784,1.0,1.0
+Random,10,3,784,1.0,1.0
+Random,10,4,784,1.0,1.0
+Random,10,5,784,1.0,1.0
+Random,10,6,784,1.0,1.0
+Random,10,7,784,1.0,1.0
+Random,10,8,784,1.0,1.0
+Random,10,9,784,1.0,1.0
+Random,20,0,784,1.0,1.0
+Random,20,1,784,1.0,1.0
+Random,20,2,784,1.0,1.0
+Random,20,3,784,1.0,1.0
+Random,20,4,784,1.0,1.0
+Random,20,5,784,1.0,1.0
+Random,20,6,784,1.0,1.0
+Random,20,7,784,1.0,1.0
+Random,20,8,784,1.0,1.0
+Random,20,9,784,1.0,1.0
+Random,40,0,784,1.0,1.0
+Random,40,1,784,1.0,1.0
+Random,40,2,784,1.0,1.0
+Random,40,3,784,1.0,1.0
+Random,40,4,784,1.0,1.0
+Random,40,5,784,1.0,1.0
+Random,40,6,784,1.0,1.0
+Random,40,7,784,1.0,1.0
+Random,40,8,784,1.0,1.0
+Random,40,9,784,1.0,1.0
+Random,80,0,784,0.5041666666666667,1.0
+Random,80,1,784,0.575,1.0
+Random,80,2,784,0.6791666666666667,1.0
+Random,80,3,784,0.5291666666666667,1.0
+Random,80,4,784,0.6166666666666667,1.0
+Random,80,5,784,0.5458333333333333,1.0
+Random,80,6,784,0.625,1.0
+Random,80,7,784,0.575,1.0
+Random,80,8,784,0.6458333333333334,1.0
+Random,80,9,784,0.48333333333333334,1.0
+Random,160,0,784,0.0,1.0
+Random,160,1,784,0.0,1.0
+Random,160,2,784,0.0,1.0
+Random,160,3,784,0.0,1.0
+Random,160,4,784,0.0,1.0
+Random,160,5,784,0.0,1.0
+Random,160,6,784,0.0,1.0
+Random,160,7,784,0.0,1.0
+Random,160,8,784,0.0,1.0
+Random,160,9,784,0.0,1.0
+Same digit,5,0,784,0.0,0.0
+Same digit,5,1,784,0.0,0.0
+Same digit,5,2,784,0.0,0.0
+Same digit,5,3,784,0.0,0.13333333333333333
+Same digit,5,4,784,0.0,0.0
+Same digit,5,5,784,0.0,0.0
+Same digit,5,6,784,0.0,0.0
+Same digit,5,7,784,0.0,0.0
+Same digit,5,8,784,0.0,0.0
+Same digit,5,9,784,0.0,0.0
+Same digit,10,0,784,0.0,0.0
+Same digit,10,1,784,0.0,0.0
+Same digit,10,2,784,0.0,0.0
+Same digit,10,3,784,0.0,0.0
+Same digit,10,4,784,0.0,0.0
+Same digit,10,5,784,0.0,0.0
+Same digit,10,6,784,0.0,0.0
+Same digit,10,7,784,0.0,0.0
+Same digit,10,8,784,0.0,0.0
+Same digit,10,9,784,0.0,0.0
+Same digit,20,0,784,0.0,0.0
+Same digit,20,1,784,0.0,0.0
+Same digit,20,2,784,0.0,0.0
+Same digit,20,3,784,0.0,0.0
+Same digit,20,4,784,0.0,0.0
+Same digit,20,5,784,0.0,0.0
+Same digit,20,6,784,0.0,0.0
+Same digit,20,7,784,0.0,0.0
+Same digit,20,8,784,0.0,0.0
+Same digit,20,9,784,0.0,0.0
+Same digit,40,0,784,0.0,0.0
+Same digit,40,1,784,0.0,0.0
+Same digit,40,2,784,0.0,0.0
+Same digit,40,3,784,0.0,0.0
+Same digit,40,4,784,0.0,0.0
+Same digit,40,5,784,0.0,0.0
+Same digit,40,6,784,0.0,0.0
+Same digit,40,7,784,0.0,0.0
+Same digit,40,8,784,0.0,0.0
+Same digit,40,9,784,0.0,0.0
+Same digit,80,0,784,0.0,0.0
+Same digit,80,1,784,0.0,0.0
+Same digit,80,2,784,0.0,0.0
+Same digit,80,3,784,0.0,0.0
+Same digit,80,4,784,0.0,0.0
+Same digit,80,5,784,0.0,0.0
+Same digit,80,6,784,0.0,0.0
+Same digit,80,7,784,0.0,0.0
+Same digit,80,8,784,0.0,0.0
+Same digit,80,9,784,0.0,0.0
+Same digit,160,0,784,0.0,0.0
+Same digit,160,1,784,0.0,0.0
+Same digit,160,2,784,0.0,0.0
+Same digit,160,3,784,0.0,0.0
+Same digit,160,4,784,0.0,0.0
+Same digit,160,5,784,0.0,0.0
+Same digit,160,6,784,0.0,0.0
+Same digit,160,7,784,0.0,0.0
+Same digit,160,8,784,0.0,0.0
+Same digit,160,9,784,0.0,0.0
+Mixed digit,5,0,784,0.0,0.0
+Mixed digit,5,1,784,0.0,0.3333333333333333
+Mixed digit,5,2,784,0.0,0.2
+Mixed digit,5,3,784,0.0,0.0
+Mixed digit,5,4,784,0.0,1.0
+Mixed digit,5,5,784,0.0,0.0
+Mixed digit,5,6,784,0.0,0.6666666666666666
+Mixed digit,5,7,784,0.0,0.0
+Mixed digit,5,8,784,0.0,0.6
+Mixed digit,5,9,784,0.0,1.0
+Mixed digit,10,0,784,0.0,0.0
+Mixed digit,10,1,784,0.0,0.0
+Mixed digit,10,2,784,0.0,0.0
+Mixed digit,10,3,784,0.0,0.0
+Mixed digit,10,4,784,0.0,0.0
+Mixed digit,10,5,784,0.0,0.0
+Mixed digit,10,6,784,0.0,0.0
+Mixed digit,10,7,784,0.0,0.0
+Mixed digit,10,8,784,0.0,0.0
+Mixed digit,10,9,784,0.0,0.0
+Mixed digit,20,0,784,0.0,0.0
+Mixed digit,20,1,784,0.0,0.0
+Mixed digit,20,2,784,0.0,0.0
+Mixed digit,20,3,784,0.0,0.0
+Mixed digit,20,4,784,0.0,0.0
+Mixed digit,20,5,784,0.0,0.0
+Mixed digit,20,6,784,0.0,0.0
+Mixed digit,20,7,784,0.0,0.0
+Mixed digit,20,8,784,0.0,0.0
+Mixed digit,20,9,784,0.0,0.0
+Mixed digit,40,0,784,0.0,0.0
+Mixed digit,40,1,784,0.0,0.0
+Mixed digit,40,2,784,0.0,0.0
+Mixed digit,40,3,784,0.0,0.0
+Mixed digit,40,4,784,0.0,0.0
+Mixed digit,40,5,784,0.0,0.0
+Mixed digit,40,6,784,0.0,0.0
+Mixed digit,40,7,784,0.0,0.0
+Mixed digit,40,8,784,0.0,0.0
+Mixed digit,40,9,784,0.0,0.0
+Mixed digit,80,0,784,0.0,0.0
+Mixed digit,80,1,784,0.0,0.0
+Mixed digit,80,2,784,0.0,0.0
+Mixed digit,80,3,784,0.0,0.0
+Mixed digit,80,4,784,0.0,0.0
+Mixed digit,80,5,784,0.0,0.0
+Mixed digit,80,6,784,0.0,0.0
+Mixed digit,80,7,784,0.0,0.0
+Mixed digit,80,8,784,0.0,0.0
+Mixed digit,80,9,784,0.0,0.0
+Mixed digit,160,0,784,0.0,0.0
+Mixed digit,160,1,784,0.0,0.0
+Mixed digit,160,2,784,0.0,0.0
+Mixed digit,160,3,784,0.0,0.0
+Mixed digit,160,4,784,0.0,0.0
+Mixed digit,160,5,784,0.0,0.0
+Mixed digit,160,6,784,0.0,0.0
+Mixed digit,160,7,784,0.0,0.0
+Mixed digit,160,8,784,0.0,0.0
+Mixed digit,160,9,784,0.0,0.0

@@ -1,0 +1,7 @@
+__pycache__/
+.ipynb_checkpoints/
+data/
+project.ipynb
+.DS_Store
+.env
+.venv/
