@@ -11,7 +11,7 @@ Same digit,5,1,Original,784,2,0.0
 Same digit,5,1,Original,784,4,0.0
 Same digit,5,1,Original,784,6,0.0
 Same digit,5,1,Original,784,8,0.2
-Same digit,5,1,Background removed,161,2,0.5333333333333333
+Same digit,5,1,Background removed,161,2,0.6
 Same digit,5,1,Background removed,161,4,1.0
 Same digit,5,1,Background removed,161,6,1.0
 Same digit,5,1,Background removed,161,8,1.0
@@ -107,7 +107,7 @@ Same digit,10,3,Original,784,2,0.0
 Same digit,10,3,Original,784,4,0.0
 Same digit,10,3,Original,784,6,0.0
 Same digit,10,3,Original,784,8,0.1
-Same digit,10,3,Background removed,255,2,0.06666666666666667
+Same digit,10,3,Background removed,255,2,0.1
 Same digit,10,3,Background removed,255,4,1.0
 Same digit,10,3,Background removed,255,6,1.0
 Same digit,10,3,Background removed,255,8,1.0
@@ -419,7 +419,7 @@ Mixed digit,10,2,Original,784,2,0.0
 Mixed digit,10,2,Original,784,4,0.0
 Mixed digit,10,2,Original,784,6,0.2
 Mixed digit,10,2,Original,784,8,1.0
-Mixed digit,10,2,Background removed,366,2,0.06666666666666667
+Mixed digit,10,2,Background removed,366,2,0.13333333333333333
 Mixed digit,10,2,Background removed,366,4,1.0
 Mixed digit,10,2,Background removed,366,6,1.0
 Mixed digit,10,2,Background removed,366,8,1.0
