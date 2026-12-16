@@ -1,25 +1,24 @@
 # Higher-Order Hopfield Networks
 
-How does similarity between memories affect exact recall? This project compares the classical Hopfield network with even-order polynomial networks on random binary patterns, correlated synthetic patterns and MNIST digits.
+This project investigates how similarity between stored memories affects retrieval accuracy in Hopfield networks. We compare classical Hopfield networks with higher-order polynomial networks using random binary patterns, correlated synthetic patterns, and MNIST handwritten digits.
 
-1. **Capacity** varies the number of stored memories at 10% noise.
-2. **Noise robustness** varies corruption from 0% to 45%.
-3. **Crosstalk** measures overlap and classifies retrieval failures.
-4. **Background removal** compares MNIST images before and after removing pixels black in every stored image.
-5. **Interaction order** compares orders 2, 4, 6 and 8.
+## Experiments
 
-## Run
+1. **Memory Capacity** — How the number of stored memories affects retrieval.
+2. **Noise Robustness** — How well networks recover corrupted memories.
+3. **Crosstalk** — How similarity between memories affects retrieval.
+4. **Background Removal** — Whether removing shared background pixels improves MNIST retrieval.
+5. **Interaction Order** — Comparing second-, fourth-, sixth-, and eighth-order networks.
 
-From the repository root, using Python 3.14 and a virtual environment on macOS or Linux, run
+## Repository Structure
 
-```sh
-python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
-python -m unittest -v
-jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=-1 0[1-5]_*.ipynb
-```
+- `hopfield_classic.py` — Classical Hopfield network.
+- `hopfield_poly.py` — Polynomial Hopfield network for any positive even interaction order.
+- `experiment_utils.py` — Shared sampling and noise functions.
+- `01_capacity.ipynb` through `05_interaction_order.ipynb` — Experiment notebooks.
+- `results/` — Experimental results (CSV).
+- `figures/` — Generated figures (PNG).
 
-You can also open any numbered notebook in JupyterLab and run all cells. The first run downloads MNIST to the ignored `data/` folder. Each notebook creates [results/](results/) for CSVs and [figures/](figures/) for PNGs if needed.
+## Key Findings
 
-`hopfield_classic.py` is the independent reference. `hopfield_poly.py` accepts any positive even `n` and defaults to 4. The notebooks share sampling and noise code in `experiment_utils.py`. See [validation results](VALIDATION.md) for the comparison with the paper.
+Higher interaction orders substantially improve retrieval of correlated memories. Removing shared background pixels also improves MNIST retrieval, although it changes the number of neurons and therefore does not isolate the effect of reduced crosstalk.
