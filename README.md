@@ -19,6 +19,31 @@ This project investigates how similarity between stored memories affects retriev
 - `results/` — Experimental results (CSV).
 - `figures/` — Generated figures (PNG).
 
+## Reproducing the Results
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Ielsissi06/higher-order-hopfield-networks.git
+cd higher-order-hopfield-networks
+```
+
+Install the required dependencies:
+
+```bash
+python3 -m pip install -r requirements.txt
+```
+
+Launch JupyterLab:
+
+```bash
+jupyter lab
+```
+
+Run the experiment notebooks to reproduce the numerical results and figures presented in the report.
+
+Results are saved in `results/`, and generated figures are saved in `figures/`.
+
 ## Key Findings
 
 Higher interaction orders substantially improve retrieval of correlated memories. Removing shared background pixels also improves MNIST retrieval, although it changes the number of neurons and therefore does not isolate the effect of reduced crosstalk.
